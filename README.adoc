@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -35,6 +36,15 @@ Native D implementation of Asciidoctor (AsciiDoc → AST → HTML5).
 
 Repository: https://github.com/dlang-supplemental/asciidoctor-d
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == Completion rate: *100%* (55 / 55; 55 done, 0 not started)
 
