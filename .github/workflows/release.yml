@@ -159,6 +159,7 @@ jobs:
         with:
           name: asciidoctor-d-${{ matrix.target }}
           path: asciidoctor-d-${{ matrix.target }}.*
+          retention-days: 1
 
   release:
     needs: build
